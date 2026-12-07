@@ -1,61 +1,61 @@
 # translation of kmix.po to Uzbek
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmix\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2006-03-20 00:08+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: apps/kmixctrl.cpp:40
-#, fuzzy, kde-format
-#| msgid "KMix"
+#, kde-format
 msgid "KMixCtrl"
-msgstr "KMix"
+msgstr "KMixCtrl"
 
 #: apps/kmixctrl.cpp:41
 #, kde-format
 msgid "kmixctrl - KMix volume save/restore utility"
-msgstr ""
+msgstr "kmixctrl - KMix tovuş balandligini saqlaş/tiklaş vositasi"
 
 #: apps/kmixctrl.cpp:43
 #, kde-format
 msgid "(c) 2000 by Stefan Schimanski"
-msgstr ""
+msgstr "(c) 2000 Stefan Schimanski"
 
 #: apps/kmixctrl.cpp:45 apps/kmixmain.cpp:76
 #, kde-format
 msgid "Stefan Schimanski"
-msgstr ""
+msgstr "Stefan Schimanski"
 
 #: apps/kmixctrl.cpp:51
 #, kde-format
 msgid "Save current volumes as default"
-msgstr ""
+msgstr "Joriy tovuş balandliklarini standart sifatida saqlaş"
 
 #: apps/kmixctrl.cpp:53
 #, kde-format
 msgid "Restore default volumes"
-msgstr ""
+msgstr "Standart tovuş balandliklarini tiklaş"
 
 #: apps/kmixmain.cpp:59
 #, kde-format
@@ -65,52 +65,52 @@ msgstr "KMix"
 #: apps/kmixmain.cpp:60
 #, kde-format
 msgid "KMix - KDE's full featured mini mixer"
-msgstr ""
+msgstr "KMix - KDE ning töliq imkoniyatli mini mikşeri"
 
 #: apps/kmixmain.cpp:61
 #, kde-format
 msgid "(c) 1996-2024 The KMix Authors"
-msgstr ""
+msgstr "(c) 1996-2024 KMix mualliflari"
 
 #: apps/kmixmain.cpp:64
 #, kde-format
 msgid "Christian Esken"
-msgstr ""
+msgstr "Christian Esken"
 
 #: apps/kmixmain.cpp:64
 #, kde-format
 msgid "Original author and current maintainer"
-msgstr ""
+msgstr "Asl muallif va joriy taʼminotçi"
 
 #: apps/kmixmain.cpp:65
 #, kde-format
 msgid "Colin Guthrie"
-msgstr ""
+msgstr "Colin Guthrie"
 
 #: apps/kmixmain.cpp:65
 #, kde-format
 msgid "PulseAudio support"
-msgstr ""
+msgstr "PulseAudio qöllab-quvvatlaşi"
 
 #: apps/kmixmain.cpp:66
 #, kde-format
 msgid "Helio Chissini de Castro"
-msgstr ""
+msgstr "Helio Chissini de Castro"
 
 #: apps/kmixmain.cpp:66
 #, kde-format
 msgid "ALSA 0.9x port"
-msgstr ""
+msgstr "ALSA 0.9x porti"
 
 #: apps/kmixmain.cpp:67
 #, kde-format
 msgid "Brian Hanson"
-msgstr ""
+msgstr "Brian Hanson"
 
 #: apps/kmixmain.cpp:67
 #, kde-format
 msgid "Solaris support"
-msgstr ""
+msgstr "Solaris qöllab-quvvatlaşi"
 
 #. i18n("Helge Deller")      , i18n("HP/UX port"), "deller@gmx.de");
 #. The initial support was for ALSA 0.5. The new code is not based on it IIRC.
@@ -119,243 +119,245 @@ msgstr ""
 #: apps/kmixmain.cpp:74
 #, kde-format
 msgid "Jonathan Marten"
-msgstr ""
+msgstr "Jonathan Marten"
 
 #: apps/kmixmain.cpp:74
 #, kde-format
 msgid "KF5 hotplugging, ALSA/OSS volume feedback, GUI improvements, KF6 port"
 msgstr ""
+"KF5 tez ulaniş, ALSA/OSS tovuş teskari aloqasi, GUI yaxşilaşlari, KF6 porti"
 
 #: apps/kmixmain.cpp:75
 #, kde-format
 msgid "Igor Poboiko"
-msgstr ""
+msgstr "Igor Poboiko"
 
 #: apps/kmixmain.cpp:75
 #, kde-format
 msgid "Plasma Dataengine"
-msgstr ""
+msgstr "Plasma maʼlumot dvigateli"
 
 #: apps/kmixmain.cpp:76
 #, kde-format
 msgid "Temporary maintainer"
-msgstr ""
+msgstr "Vaqtinçalik kuzatuvçi"
 
 #: apps/kmixmain.cpp:77
 #, kde-format
 msgid "Sebestyen Zoltan"
-msgstr ""
+msgstr "Sebestyen Zoltan"
 
 #: apps/kmixmain.cpp:77 apps/kmixmain.cpp:78
 #, kde-format
 msgid "*BSD fixes"
-msgstr ""
+msgstr "*BSD tuzatişlari"
 
 #: apps/kmixmain.cpp:78
 #, kde-format
 msgid "Lennart Augustsson"
-msgstr ""
+msgstr "Lennart Augustsson"
 
 #: apps/kmixmain.cpp:79
 #, kde-format
 msgid "Nadeem Hasan"
-msgstr ""
+msgstr "Nadeem Hasan"
 
 #: apps/kmixmain.cpp:79
 #, kde-format
 msgid "Mute and volume preview, other fixes"
-msgstr ""
+msgstr "Ovozni öçiriş va balandlikni oldindan köriş, boşqa tuzatişlar"
 
 #: apps/kmixmain.cpp:80
 #, kde-format
 msgid "Erwin Mascher"
-msgstr ""
+msgstr "Erwin Mascher"
 
 #: apps/kmixmain.cpp:80
 #, kde-format
 msgid "Improving support for emu10k1 based soundcards"
-msgstr ""
+msgstr "emu10k1 asosidagi tovuş kartalarini qöllab-quvvatlaşni yaxşilaş"
 
 #: apps/kmixmain.cpp:81
 #, kde-format
 msgid "Valentin Rusu"
-msgstr ""
+msgstr "Valentin Rusu"
 
 #: apps/kmixmain.cpp:81
 #, kde-format
 msgid "TerraTec DMX6Fire support"
-msgstr ""
+msgstr "TerraTec DMX6Fire qöllab-quvvatlaşi"
 
 #: apps/kmixmain.cpp:89
 #, kde-format
 msgid "PulseAudio"
-msgstr ""
+msgstr "PulseAudio"
 
 #: apps/kmixmain.cpp:90
 #, kde-format
 msgid "Sound server"
-msgstr ""
+msgstr "Tovuş serveri"
 
 #: apps/kmixmain.cpp:95
 #, kde-format
 msgid "ALSA"
-msgstr ""
+msgstr "ALSA"
 
 #: apps/kmixmain.cpp:96
 #, kde-format
 msgid "Advanced Linux Sound Architecture"
-msgstr ""
+msgstr "Advanced Linux Sound Architecture (ALSA)"
 
 #: apps/kmixmain.cpp:101
 #, kde-format
 msgid "OSS 3"
-msgstr ""
+msgstr "OSS 3"
 
 #: apps/kmixmain.cpp:102 apps/kmixmain.cpp:107
 #, kde-format
 msgid "Open Sound System"
-msgstr ""
+msgstr "Open Sound System (OSS)"
 
 #: apps/kmixmain.cpp:106
 #, kde-format
 msgid "OSS 4"
-msgstr ""
+msgstr "OSS 4"
 
 #: apps/kmixmain.cpp:122
 #, kde-format
 msgid "Inhibit showing the KMix main window, if KMix is already running."
 msgstr ""
+"Agar KMix allaqaçon işlayotgan bölsa, KMix asosiy oynasini körsatişni "
+"taqiqlaş."
 
 #: apps/kmixmain.cpp:123
 #, kde-format
 msgid "Start KMix in failsafe mode."
-msgstr ""
+msgstr "KMix ni xavfsiz rejimda işga tuşiriş."
 
 #: apps/kmixmain.cpp:124
 #, kde-format
 msgid "A list of backends to use (for testing only)."
-msgstr ""
+msgstr "Işlatiş uçun backendlar röyxati (faqat sinov uçun)."
 
 #: apps/kmixmain.cpp:124
 #, kde-format
 msgid "name[,name...]"
-msgstr ""
+msgstr "nomi[,nomi...]"
 
 #: apps/kmixmain.cpp:125
 #, kde-format
 msgid "Enable the (experimental) multiple driver mode."
-msgstr ""
+msgstr "Köp drayverli (tajribaviy) rejimni yoqiş."
 
 #: apps/kmixmain.cpp:126
 #, kde-format
 msgid "Do not show the system tray volume control."
-msgstr ""
+msgstr "Tizim patnisida tovuş balandligi boşqaruvi körsatilmasin."
 
 #: apps/kmixwindow.cpp:166
 #, kde-format
 msgid "Hide Mixer Window"
-msgstr "Mikserning oynasini bekitish"
+msgstr "Mikşer oynasini yaşiriş"
 
 #: apps/kmixwindow.cpp:176
 #, kde-format
 msgid "Audio Setup..."
-msgstr ""
+msgstr "Audio sozlamalari..."
 
 #: apps/kmixwindow.cpp:181
-#, fuzzy, kde-format
-#| msgid "&Channels"
+#, kde-format
 msgid "Configure &Channels..."
-msgstr "&Kanallar"
+msgstr "&Kanallarni sozlaş..."
 
 #: apps/kmixwindow.cpp:186
 #, kde-format
 msgid "Select Master Channel..."
-msgstr ""
+msgstr "Asosiy kanalni tanlaş..."
 
 #: apps/kmixwindow.cpp:192
 #, kde-format
 msgid "Save volume profile 1"
-msgstr ""
+msgstr "1-tovuş profilini saqlaş"
 
 #: apps/kmixwindow.cpp:197
 #, kde-format
 msgid "Save volume profile 2"
-msgstr ""
+msgstr "2-tovuş profilini saqlaş"
 
 #: apps/kmixwindow.cpp:202
 #, kde-format
 msgid "Save volume profile 3"
-msgstr ""
+msgstr "3-tovuş profilini saqlaş"
 
 #: apps/kmixwindow.cpp:207
 #, kde-format
 msgid "Save volume profile 4"
-msgstr ""
+msgstr "4-tovuş profilini saqlaş"
 
 #: apps/kmixwindow.cpp:212
 #, kde-format
 msgid "Load volume profile 1"
-msgstr ""
+msgstr "1-tovuş profilini yuklaş"
 
 #: apps/kmixwindow.cpp:217
 #, kde-format
 msgid "Load volume profile 2"
-msgstr ""
+msgstr "2-tovuş profilini yuklaş"
 
 #: apps/kmixwindow.cpp:222
 #, kde-format
 msgid "Load volume profile 3"
-msgstr ""
+msgstr "3-tovuş profilini yuklaş"
 
 #: apps/kmixwindow.cpp:227
 #, kde-format
 msgid "Load volume profile 4"
-msgstr ""
+msgstr "4-tovuş profilini yuklaş"
 
 #: apps/kmixwindow.cpp:238
 #, kde-format
 msgid "Increase Volume"
-msgstr ""
+msgstr "Ovozni oşiriş"
 
 #: apps/kmixwindow.cpp:245
 #, kde-format
 msgid "Decrease Volume"
-msgstr ""
+msgstr "Ovozni pasaytiriş"
 
 #: apps/kmixwindow.cpp:250 gui/mdwslider.cpp:101
 #, kde-format
 msgid "Mute"
-msgstr "Tovushsiz"
+msgstr "Ovozni öçiriş"
 
 #: apps/kmixwindow.cpp:264
 #, kde-format
 msgid "Add new view"
-msgstr ""
+msgstr "Yangi köriniş qöşiş"
 
 #: apps/kmixwindow.cpp:781
 #, kde-format
 msgid "Cannot add view - GUIProfile is invalid."
-msgstr ""
+msgstr "Körinişni qöşib bölmadi - GUIProfile yaroqsiz."
 
 #: apps/kmixwindow.cpp:781 apps/kmixwindow.cpp:788
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Xato"
 
 #: apps/kmixwindow.cpp:788
 #, kde-format
 msgid "Cannot add view - View already exists."
-msgstr ""
+msgstr "Körinişni qöşib bölmadi - köriniş allaqaçon mavjud."
 
 #: apps/kmixwindow.cpp:856
 #, kde-format
 msgid "The sound device '%1' was connected."
-msgstr ""
+msgstr "'%1' tovuş qurilmasi ulandi."
 
 #: apps/kmixwindow.cpp:909
 #, kde-format
 msgid "The sound device '%1' was disconnected."
-msgstr ""
+msgstr "'%1' tovuş qurilmasi uzildi."
 
 #: apps/kmixwindow.cpp:934
 #, kde-format
@@ -363,11 +365,13 @@ msgid ""
 "The current master device was disconnected. Changing master to '%1' on "
 "device '%2'."
 msgstr ""
+"Joriy asosiy qurilma uzildi. Asosiy qurilma '%2' qurilmasidagi '%1' ga "
+"özgartirilmoqda."
 
 #: apps/kmixwindow.cpp:941
 #, kde-format
 msgid "The last sound device was disconnected. No sound devices are available."
-msgstr ""
+msgstr "Oxirgi tovuş qurilmasi uzildi. Heç qanday tovuş qurilmasi mavjud emas."
 
 #: apps/kmixwindow.cpp:1186
 #, kde-format
@@ -376,18 +380,19 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Yordamçi dastur örnatilmagan yoki işlamayapti.\n"
+"\n"
+"%1"
 
 #: apps/kmixwindow.cpp:1236
-#, fuzzy, kde-format
-#| msgid "Mixer"
+#, kde-format
 msgid "Mixer (%1)"
-msgstr "Mikser"
+msgstr "Mikşer (%1)"
 
 #: apps/volumefeedback.cpp:280
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume Control Feedback Sound"
-msgstr "Tovush"
+msgstr "Tovuş balandligini boşqariş teskari aloqa tovuşi"
 
 #: backends/mixer_alsa9.cpp:964
 #, kde-format
@@ -395,6 +400,8 @@ msgid ""
 "You do not have permission to access the alsa mixer device.\n"
 "Please verify if all alsa devices are properly created."
 msgstr ""
+"ALSA mikşer qurilmasiga kiriş ruxsatingiz yöq.\n"
+"Barça ALSA qurilmalari töğri yaratilganligini tekşiring."
 
 #: backends/mixer_alsa9.cpp:968
 #, kde-format
@@ -403,35 +410,38 @@ msgid ""
 "Please check that the soundcard is installed and the\n"
 "soundcard driver is loaded.\n"
 msgstr ""
+"ALSA mikşeri topilmadi.\n"
+"Tovuş kartasi örnatilganligi va\n"
+"tovuş kartasi drayveri yuklanganligini tekşiring.\n"
 
 #: backends/mixer_mpris2.cpp:53
 #, kde-format
 msgid "Application Streams"
-msgstr ""
+msgstr "Ilova oqimlari"
 
 #: backends/mixer_oss.cpp:73
 msgid "Volume"
-msgstr "Tovush"
+msgstr "Tovuş"
 
 #: backends/mixer_oss.cpp:73
 msgid "Bass"
-msgstr ""
+msgstr "Bas"
 
 #: backends/mixer_oss.cpp:73
 msgid "Treble"
-msgstr ""
+msgstr "Yuqori çastotalar"
 
 #: backends/mixer_oss.cpp:74
 msgid "Synth"
-msgstr ""
+msgstr "Sintezator"
 
 #: backends/mixer_oss.cpp:74
 msgid "Pcm"
-msgstr ""
+msgstr "PCM"
 
 #: backends/mixer_oss.cpp:74
 msgid "Speaker"
-msgstr ""
+msgstr "Karnay (dinamik)"
 
 #: backends/mixer_oss.cpp:75 backends/mixer_sun.cpp:74
 #, kde-format
@@ -441,67 +451,63 @@ msgstr "Mikrofon"
 #: backends/mixer_oss.cpp:75 backends/mixer_sun.cpp:76
 #, kde-format
 msgid "CD"
-msgstr ""
+msgstr "CD"
 
 #: backends/mixer_oss.cpp:75
 msgid "Line"
-msgstr ""
+msgstr "Liniya"
 
 #: backends/mixer_oss.cpp:76
-#, fuzzy
-#| msgid "KMix"
 msgid "Mix"
-msgstr "KMix"
+msgstr "Aralaşma"
 
 #: backends/mixer_oss.cpp:76
 msgid "Pcm2"
-msgstr ""
+msgstr "PCM2"
 
 #: backends/mixer_oss.cpp:76
-#, fuzzy
-#| msgid "Record"
 msgid "RecMon"
-msgstr "Yozish"
+msgstr "Yozuv nazorati"
 
 #: backends/mixer_oss.cpp:77
 msgid "IGain"
-msgstr ""
+msgstr "Kiriş kuçaytirgiçi"
 
 #: backends/mixer_oss.cpp:77
 msgid "OGain"
-msgstr ""
+msgstr "Çiqiş kuçaytirgiçi"
 
 #: backends/mixer_oss.cpp:77
 msgid "Line1"
-msgstr ""
+msgstr "Liniya 1"
 
 #: backends/mixer_oss.cpp:78
 msgid "Line2"
-msgstr ""
+msgstr "Liniya 2"
 
 #: backends/mixer_oss.cpp:78
 msgid "Line3"
-msgstr ""
+msgstr "Liniya 3"
 
 #: backends/mixer_oss.cpp:78
 msgid "Digital1"
-msgstr ""
+msgstr "Raqamli 1"
 
 #: backends/mixer_oss.cpp:79
 msgid "Digital2"
-msgstr ""
+msgstr "Raqamli 2"
 
 #: backends/mixer_oss.cpp:79
 msgid "Digital3"
-msgstr ""
+msgstr "Raqamli 3"
 
 #: backends/mixer_oss.cpp:79
 msgid "PhoneIn"
-msgstr ""
+msgstr "Telefon kirişi"
 
 #: backends/mixer_oss.cpp:80
 msgid "PhoneOut"
-msgstr ""
+msgstr "Telefon çiqişi"
 
 #: backends/mixer_oss.cpp:80
 msgid "Video"
@@ -513,15 +519,15 @@ msgstr "Radio"
 
 #: backends/mixer_oss.cpp:81
 msgid "Monitor"
-msgstr ""
+msgstr "Monitor"
 
 #: backends/mixer_oss.cpp:84
 msgid "3D-depth"
-msgstr ""
+msgstr "3D-çuqurlik"
 
 #: backends/mixer_oss.cpp:84
 msgid "3D-center"
-msgstr ""
+msgstr "3D-markaz"
 
 #: backends/mixer_oss.cpp:85 backends/mixer_oss.cpp:86 core/mixdevice.cpp:124
 #, kde-format
@@ -530,7 +536,7 @@ msgstr "nomaʼlum"
 
 #: backends/mixer_oss.cpp:86
 msgid "unused"
-msgstr "ishlatilmagan"
+msgstr "foydalanilmagan"
 
 #: backends/mixer_oss.cpp:240 backends/mixer_oss4.cpp:526
 #, kde-format
@@ -538,6 +544,9 @@ msgid ""
 "kmix: You do not have permission to access the mixer device.\n"
 "Login as root and do a 'chmod a+rw /dev/mixer*' to allow the access."
 msgstr ""
+"kmix: Mikşer qurilmasiga kiriş ruxsatingiz yöq.\n"
+"Kirişga ruxsat beriş uçun root sifatida kiring va 'chmod a+rw /dev/mixer*' "
+"buyruğini bajaring."
 
 #: backends/mixer_oss.cpp:244
 #, kde-format
@@ -548,6 +557,11 @@ msgid ""
 "On Linux you might need to use 'insmod' to load the driver.\n"
 "Use 'soundon' when using commercial OSS."
 msgstr ""
+"kmix: Mikşer topilmadi.\n"
+"Tovuş kartasi örnatilganligi va tovuş kartasi\n"
+"drayveri yuklanganligini tekşiring.\n"
+"Linuxda drayverni yuklaş uçun 'insmod' işlatişingiz kerak bölişi mumkin.\n"
+"Tijoriy OSS dan foydalanganda 'soundon' ni işlating."
 
 #: backends/mixer_oss4.cpp:530
 #, kde-format
@@ -558,73 +572,76 @@ msgid ""
 "On Linux you might need to use 'insmod' to load the driver.\n"
 "Use 'soundon' when using OSS4 from 4front."
 msgstr ""
+"kmix: Mikşer topilmadi.\n"
+"Tovuş kartasi örnatilganligi va tovuş kartasi\n"
+"drayveri yuklanganligini tekşiring.\n"
+"Linuxda drayverni yuklaş uçun 'insmod' işlatişingiz kerak bölişi mumkin.\n"
+"4front OSS4 dan foydalanganda 'soundon' ni işlating."
 
 #: backends/mixer_pulse.cpp:352 backends/mixer_pulse.cpp:409
 #, kde-format
 msgid "Unknown Application"
-msgstr ""
+msgstr "Nomaʼlum ilova"
 
 #: backends/mixer_pulse.cpp:455
 #, kde-format
 msgid "Event Sounds"
-msgstr ""
+msgstr "Hodisa tovuşlari"
 
 #: backends/mixer_pulse.cpp:1086 backends/mixer_sndio.cpp:171
 #, kde-format
 msgid "Playback Devices"
-msgstr ""
+msgstr "Ijro etiş qurilmalari"
 
 #: backends/mixer_pulse.cpp:1094 backends/mixer_sndio.cpp:178
 #, kde-format
 msgid "Capture Devices"
-msgstr ""
+msgstr "Yozib oliş qurilmalari"
 
 #: backends/mixer_pulse.cpp:1102 backends/mixer_sndio.cpp:185
 #, kde-format
 msgid "Playback Streams"
-msgstr ""
+msgstr "Ijro etiş oqimlari"
 
 #: backends/mixer_pulse.cpp:1113
 #, kde-format
 msgid "Capture Streams"
-msgstr ""
+msgstr "Yozib oliş oqimlari"
 
 #: backends/mixer_sndio.cpp:164
 #, kde-format
 msgid "Server Devices"
-msgstr ""
+msgstr "Server qurilmalari"
 
 #: backends/mixer_sun.cpp:69
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Master Volume"
-msgstr "Tovush"
+msgstr "Asosiy tovuş balandligi"
 
 #: backends/mixer_sun.cpp:70
 #, kde-format
 msgid "Internal Speaker"
-msgstr ""
+msgstr "Içki dinamik"
 
 #: backends/mixer_sun.cpp:71
 #, kde-format
 msgid "Headphone"
-msgstr ""
+msgstr "Quloqçin"
 
 #: backends/mixer_sun.cpp:72
 #, kde-format
 msgid "Line Out"
-msgstr ""
+msgstr "Liniya çiqişi"
 
 #: backends/mixer_sun.cpp:73
-#, fuzzy, kde-format
-#| msgid "Record"
+#, kde-format
 msgid "Record Monitor"
-msgstr "Yozish"
+msgstr "Yozuv monitori"
 
 #: backends/mixer_sun.cpp:75
 #, kde-format
 msgid "Line In"
-msgstr ""
+msgstr "Liniya kirişi"
 
 #: backends/mixer_sun.cpp:241
 #, kde-format
@@ -632,6 +649,8 @@ msgid ""
 "kmix: You do not have permission to access the mixer device.\n"
 "Ask your system administrator to fix /dev/audioctl to allow access."
 msgstr ""
+"kmix: Mikşer qurilmasiga kiriş ruxsatingiz yöq.\n"
+"Kirişga ruxsat beriş uçun tizim maʼmuridan /dev/audioctl ni tuzatişni sörang."
 
 #: backends/mixerbackend.cpp:324
 #, kde-format
@@ -639,16 +658,18 @@ msgid ""
 "kmix:You do not have permission to access the mixer device.\n"
 "Please check your operating systems manual to allow the access."
 msgstr ""
+"kmix: Mikşer qurilmasiga kiriş ruxsatingiz yöq.\n"
+"Kirişga ruxsat beriş uçun operatsion tizim qöllanmasini tekşiring."
 
 #: backends/mixerbackend.cpp:328
 #, kde-format
 msgid "kmix: Could not write to mixer."
-msgstr ""
+msgstr "kmix: Mikşerga yozib bölmadi."
 
 #: backends/mixerbackend.cpp:331
 #, kde-format
 msgid "kmix: Could not read from mixer."
-msgstr ""
+msgstr "kmix: Mikşerdan öqib bölmadi."
 
 #: backends/mixerbackend.cpp:334
 #, kde-format
@@ -657,16 +678,21 @@ msgid ""
 "Please check that the soundcard is installed and that\n"
 "the soundcard driver is loaded.\n"
 msgstr ""
+"kmix: Mikşer topilmadi.\n"
+"Tovuş kartasi örnatilganligi va tovuş kartasi\n"
+"drayveri yuklanganligini tekşiring.\n"
 
 #: backends/mixerbackend.cpp:339
 #, kde-format
 msgid "kmix: Unknown error. Please report how you produced this error."
 msgstr ""
+"kmix: Nomaʼlum xatolik. Bu xatolikni qanday yuzaga keltirganingizni xabar "
+"bering."
 
 #: backends/mixerbackend.cpp:351
 #, kde-format
 msgid "Recording level of the microphone input."
-msgstr ""
+msgstr "Mikrofon kirişining yozib oliş darajasi."
 
 #: backends/mixerbackend.cpp:352
 #, kde-format
@@ -676,6 +702,10 @@ msgid ""
 "other controls like ADC or DAC. For headphones, soundcards often supply a "
 "Headphone control."
 msgstr ""
+"Old dinamiklar yoki barça dinamiklarning tovuş balandligini boşqaradi (tovuş "
+"kartangiz modeliga qarab). Agar raqamli çiqişdan foydalansangiz, ADC yoki "
+"DAC kabi boşqa boşqaruvlardan ham foydalanişingiz kerak bölişi mumkin. "
+"Quloqçinlar uçun tovuş kartalari köpinça Quloqçin boşqaruvini taqdim etadi."
 
 #: backends/mixerbackend.cpp:353
 #, kde-format
@@ -684,6 +714,9 @@ msgid ""
 "As such, the playback volume of such media is controlled by both this and "
 "the Master or Headphone channels."
 msgstr ""
+"MP3 yoki videolar kabi aksariyat medialar PCM kanali orqali ijro etiladi. Şu "
+"sababli bunday medialarning ijro balandligi ham uşbu kanal, ham Asosiy yoki "
+"Quloqçin kanallari tomonidan boşqariladi."
 
 #: backends/mixerbackend.cpp:354
 #, kde-format
@@ -691,123 +724,124 @@ msgid ""
 "Controls the headphone volume. Some soundcards include a switch that must be "
 "manually activated to enable the headphone output."
 msgstr ""
+"Quloqçin tovuş balandligini boşqaradi. Baʼzi tovuş kartalarida quloqçin "
+"çiqişini yoqiş uçun qölda faollaştirilişi kerak bölgan kalit mavjud."
 
 #: backends/mixerbackend.cpp:355
 #, kde-format
 msgid "---"
-msgstr ""
+msgstr "---"
 
 #: core/volume.cpp:58
 #, kde-format
 msgctxt "Channel name"
 msgid "Left"
-msgstr ""
+msgstr "Çap"
 
 #: core/volume.cpp:59
 #, kde-format
 msgctxt "Channel name"
 msgid "Right"
-msgstr ""
+msgstr "Öng"
 
 #: core/volume.cpp:60
 #, kde-format
 msgctxt "Channel name"
 msgid "Center"
-msgstr ""
+msgstr "Markaz"
 
 #: core/volume.cpp:61
 #, kde-format
 msgctxt "Channel name"
 msgid "Subwoofer"
-msgstr ""
+msgstr "Sabvufer"
 
 #: core/volume.cpp:62
 #, kde-format
 msgctxt "Channel name"
 msgid "Surround Left"
-msgstr ""
+msgstr "Atrof-muhit çapi"
 
 #: core/volume.cpp:63
 #, kde-format
 msgctxt "Channel name"
 msgid "Surround Right"
-msgstr ""
+msgstr "Atrof-muhit öngi"
 
 #: core/volume.cpp:64
 #, kde-format
 msgctxt "Channel name"
 msgid "Side Left"
-msgstr ""
+msgstr "Yon çap"
 
 #: core/volume.cpp:65
 #, kde-format
 msgctxt "Channel name"
 msgid "Side Right"
-msgstr ""
+msgstr "Yon öng"
 
 #: core/volume.cpp:66
 #, kde-format
 msgctxt "Channel name"
 msgid "Rear Center"
-msgstr ""
+msgstr "Orqa markaz"
 
 #: core/volume.cpp:68
-#, fuzzy, kde-format
-#| msgid "unknown"
+#, kde-format
 msgctxt "Channel name"
 msgid "Unknown"
-msgstr "nomaʼlum"
+msgstr "Nomaʼlum"
 
 #: gui/dialogaddview.cpp:51
 #, kde-format
 msgid "All controls"
-msgstr ""
+msgstr "Barça boşqaruvlar"
 
 #: gui/dialogaddview.cpp:52
 #, kde-format
 msgid "Only playback controls"
-msgstr ""
+msgstr "Faqat ijro boşqaruvlari"
 
 #: gui/dialogaddview.cpp:53
 #, kde-format
 msgid "Only capture controls"
-msgstr ""
+msgstr "Faqat yozib oliş boşqaruvlari"
 
 #: gui/dialogaddview.cpp:60
 #, kde-format
 msgid "Add View"
-msgstr ""
+msgstr "Köriniş qöşiş"
 
 #: gui/dialogaddview.cpp:89
 #, kde-format
 msgid "Select mixer:"
-msgstr ""
+msgstr "Mikşerni tanlang:"
 
 #: gui/dialogaddview.cpp:96
 #, kde-format
 msgid "Current mixer"
-msgstr ""
+msgstr "Joriy mikşer"
 
 #: gui/dialogaddview.cpp:116
 #, kde-format
 msgid "Select the design for the new view:"
-msgstr ""
+msgstr "Yangi köriniş dizaynini tanlang:"
 
 #: gui/dialogselectmaster.cpp:44 gui/dialogselectmaster.cpp:140
 #, kde-format
 msgid "Select Master Channel"
-msgstr ""
+msgstr "Asosiy kanalni tanlaş"
 
 #: gui/dialogselectmaster.cpp:74
 #, kde-format
 msgid "Current mixer:"
-msgstr ""
+msgstr "Joriy mikşer:"
 
 #: gui/dialogselectmaster.cpp:124
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Select the <link url=\"i\">master volume</link> channel:"
-msgstr ""
+msgstr "<link url=\"i\">Asosiy tovuş balandligi</link> kanalini tanlang:"
 
 #: gui/dialogselectmaster.cpp:132
 #, kde-kuit-format
@@ -819,130 +853,128 @@ msgid ""
 "global shortcut keys, and the <interface>Mute</interface> action in the "
 "system tray popup menu.</para>"
 msgstr ""
+"<para>Bu yerda asosiy tovuş qurilmasini (agar bittadan köp bölsa) va uning "
+"asosiy kanalini tanlaşingiz mumkin.</para><para>Asosiy kanal — tizim patnisi "
+"tovuş boşqaruvi, tovuşni kötariş/pasaytiriş va öçiriş global tezkor "
+"tugmalari hamda tizim patnisi qalqib çiquvçi menyusidagi <interface>Ovozni "
+"öçiriş</interface> amali taʼsir qiladigan kanaldir.</para>"
 
 #: gui/dialogselectmaster.cpp:203
 #, kde-format
 msgid "Automatic (%1 recommendation)"
-msgstr ""
+msgstr "Avtomatik (%1 tavsiyasi)"
 
 #: gui/dialogviewconfiguration.cpp:132
-#, fuzzy, kde-format
-#| msgid "&Channels"
+#, kde-format
 msgid "Configure Channels"
-msgstr "&Kanallar"
+msgstr "Kanallarni sozlaş"
 
 #: gui/dialogviewconfiguration.cpp:143
-#, fuzzy, kde-format
-#| msgid "&Channels"
+#, kde-format
 msgid "Configure the visible channels. Drag icons between the lists to update."
-msgstr "&Kanallar"
+msgstr ""
+"Körinadigan kanallarni sozlang. Yangilaş uçun nişonçalarni röyxatlar orasida "
+"sudrang."
 
 #: gui/dialogviewconfiguration.cpp:213
-#, fuzzy, kde-format
-#| msgid "Select Channel"
+#, kde-format
 msgid "Visible channels:"
-msgstr "Kanalni tanlash"
+msgstr "Körinadigan kanallar:"
 
 #: gui/dialogviewconfiguration.cpp:216
-#, fuzzy, kde-format
-#| msgid "Select Channel"
+#, kde-format
 msgid "Available channels:"
-msgstr "Kanalni tanlash"
+msgstr "Mavjud kanallar:"
 
 #: gui/dialogviewconfiguration.cpp:230
 #, kde-format
 msgid "Move the selected channel to the visible list"
-msgstr ""
+msgstr "Tanlangan kanalni körinadiganlar röyxatiga ötkaziş"
 
 #: gui/dialogviewconfiguration.cpp:238
 #, kde-format
 msgid "Move the selected channel to the available (hidden) list"
-msgstr ""
+msgstr "Tanlangan kanalni mavjud (yaşirin) röyxatga ötkaziş"
 
 #: gui/dialogviewconfiguration.cpp:278
 #, kde-format
 msgid "Show the selected channel"
-msgstr ""
+msgstr "Tanlangan kanalni körsatiş"
 
 #: gui/dialogviewconfiguration.cpp:279
 #, kde-format
 msgid "Hide the selected channel"
-msgstr ""
+msgstr "Tanlangan kanalni yaşiriş"
 
 #: gui/dialogviewconfiguration.cpp:280
-#, fuzzy, kde-format
-#| msgid "Select Channel"
+#, kde-format
 msgid "Visible channels"
-msgstr "Kanalni tanlash"
+msgstr "Körinadigan kanallar"
 
 #: gui/dialogviewconfiguration.cpp:281
-#, fuzzy, kde-format
-#| msgid "Select Channel"
+#, kde-format
 msgid "Available channels"
-msgstr "Kanalni tanlash"
+msgstr "Mavjud kanallar"
 
 #: gui/kmixdockwidget.cpp:64 gui/kmixprefdlg.cpp:87
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume Control"
-msgstr "Tovush"
+msgstr "Tovuş balandligini boşqariş"
 
 #: gui/kmixdockwidget.cpp:186
 #, kde-format
 msgid "M&ute"
-msgstr "Tovushsi&z"
+msgstr "Ovozni ö&çiriş"
 
 #: gui/kmixdockwidget.cpp:196
-#, fuzzy, kde-format
-#| msgid "Hide Mixer Window"
+#, kde-format
 msgid "Show Mixer Window"
-msgstr "Mikserning oynasini bekitish"
+msgstr "Mikşer oynasini körsatiş"
 
 #: gui/kmixdockwidget.cpp:222
 #, kde-format
 msgid "No mixer devices available"
-msgstr ""
+msgstr "Heç qanday mikşer qurilmasi mavjud emas"
 
 #: gui/kmixdockwidget.cpp:230
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume muted"
-msgstr "Tovush"
+msgstr "Ovoz öçirilgan"
 
 #: gui/kmixdockwidget.cpp:231
 #, kde-format
 msgid "Volume at %1%"
-msgstr "Tovush %1%"
+msgstr "Tovuş %1%"
 
 #: gui/kmixdockwidget.cpp:233
 #, kde-format
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: gui/kmixprefdlg.cpp:53
 #, kde-format
 msgid "Configure"
-msgstr ""
+msgstr "Sozlaş"
 
 #: gui/kmixprefdlg.cpp:85
 #, kde-format
 msgid "General"
-msgstr ""
+msgstr "Umumiy"
 
 #: gui/kmixprefdlg.cpp:86
 #, kde-format
 msgid "Startup"
-msgstr ""
+msgstr "Işga tuşiş"
 
 #: gui/kmixprefdlg.cpp:124
 #, kde-format
 msgid "Start KMix on desktop startup"
-msgstr ""
+msgstr "Iş stoli işga tuşganda KMix ni işga tuşiriş"
 
 #: gui/kmixprefdlg.cpp:128
 #, kde-format
 msgid "Start KMix automatically when the desktop starts"
-msgstr ""
+msgstr "Iş stoli işga tuşganda KMix ni avtomatik işga tuşiriş"
 
 #: gui/kmixprefdlg.cpp:131
 #, kde-format
@@ -950,11 +982,13 @@ msgid ""
 "Autostart will not work, because the autostart file kmix_autostart.desktop "
 "is missing. Check that KMix is installed correctly."
 msgstr ""
+"Avto-işga tuşiriş işlamaydi, çunki kmix_autostart.desktop avto-işga tuşiriş "
+"fayli yöq. KMix töğri örnatilganligini tekşiring."
 
 #: gui/kmixprefdlg.cpp:141
 #, kde-format
 msgid "Restore previous volume settings on desktop startup"
-msgstr ""
+msgstr "Iş stoli işga tuşganda oldingi tovuş balandligi sozlamalarini tiklaş"
 
 #: gui/kmixprefdlg.cpp:145
 #, kde-format
@@ -962,33 +996,35 @@ msgid ""
 "Restore all mixer volume levels and switches to their last used settings "
 "when the desktop starts"
 msgstr ""
+"Iş stoli işga tuşganda barça mikşer tovuş balandligi darajalari va "
+"kalitlarini oxirgi işlatilgan sozlamalariga tiklaş"
 
 #: gui/kmixprefdlg.cpp:148
 #, kde-format
 msgid ""
 "The volume of PulseAudio or MPRIS2 dynamic controls will not be restored."
 msgstr ""
+"PulseAudio yoki MPRIS2 dinamik boşqaruvlarining tovuş balandligi tiklanmaydi."
 
 #: gui/kmixprefdlg.cpp:166
 #, kde-format
 msgid "&Horizontal"
-msgstr "&Eniga"
+msgstr "&Gorizontal"
 
 #: gui/kmixprefdlg.cpp:167
 #, kde-format
 msgid "&Vertical"
-msgstr "Boʻyi&ga"
+msgstr "&Vertikal"
 
 #: gui/kmixprefdlg.cpp:214
 #, kde-format
 msgid "Behavior"
-msgstr ""
+msgstr "Xatti-harakat"
 
 #: gui/kmixprefdlg.cpp:228
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume overdrive"
-msgstr "Tovush"
+msgstr "Tovuş balandligini oşiriş"
 
 #: gui/kmixprefdlg.cpp:233
 #, kde-format
@@ -997,33 +1033,36 @@ msgid ""
 "Allow the volume to be raised above the recommended maximum (typically to "
 "150%)"
 msgstr ""
+"Tovuş balandligini tavsiya etilgan maksimumdan yuqoriga kötarişga ruxsat "
+"beriş (odatda 150% gaça)"
 
 #: gui/kmixprefdlg.cpp:236
 #, kde-format
 msgid "Volume overdrive is only available for PulseAudio."
-msgstr ""
+msgstr "Tovuş balandligini oşiriş faqat PulseAudio uçun mavjud."
 
 #: gui/kmixprefdlg.cpp:246
 #, kde-format
 msgid "%1 must be restarted for the volume overdrive setting to take effect."
 msgstr ""
+"Tovuş balandligini oşiriş sozlamasi kuçga kirişi uçun %1 qayta işga "
+"tuşirilişi kerak."
 
 #: gui/kmixprefdlg.cpp:256
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume feedback"
-msgstr "Tovush"
+msgstr "Tovuş teskari aloqasi"
 
 #: gui/kmixprefdlg.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Play a sample sound when the volume changes"
-msgstr ""
+msgstr "Tovuş balandligi özgarganda namuna tovuşini ijro etiş"
 
 #: gui/kmixprefdlg.cpp:264
 #, kde-format
 msgid "Volume feedback is only available when configured with Canberra."
-msgstr ""
+msgstr "Tovuş teskari aloqasi faqat Canberra bilan sozlanganda mavjud."
 
 #: gui/kmixprefdlg.cpp:286
 #, kde-kuit-format
@@ -1034,72 +1073,78 @@ msgid ""
 "wheel over the system tray icon, or moving sliders by a page step.</"
 "para><para>%1 must be restarted for this change to take effect.</para>"
 msgstr ""
+"<para>Tovuş balandligi qadamini tovuş diapazonining foizi sifatida belgilang."
+"</para><para>Bu tezkor tugmalar, tizim patnisi nişonçasi ustida siçqonça "
+"ğildiragi orqali tovuşni özgartirişga yoki slayderlarni bir sahifa qadamiga "
+"siljitişga taʼsir qiladi.</para><para>Bu özgariş kuçga kirişi uçun %1 qayta "
+"işga tuşirilişi kerak.</para>"
 
 #: gui/kmixprefdlg.cpp:293
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgid "Volume step:"
-msgstr "Tovush"
+msgstr "Tovuş balandligi qadami:"
 
 #: gui/kmixprefdlg.cpp:301
 #, kde-format
 msgid "Visual"
-msgstr ""
+msgstr "Köriniş"
 
 #: gui/kmixprefdlg.cpp:310
 #, kde-format
 msgid "Show slider &tickmarks"
-msgstr ""
+msgstr "Slayder &belgiçalarini körsatiş"
 
 #: gui/kmixprefdlg.cpp:313
 #, kde-format
 msgid "Show tick mark scales on sliders"
-msgstr ""
+msgstr "Slayderlarda belgiça şkalalarini körsatiş"
 
 #: gui/kmixprefdlg.cpp:315
 #, kde-format
 msgid "Show control &labels"
-msgstr ""
+msgstr "Boşqaruv &yorliqlarini körsatiş"
 
 #: gui/kmixprefdlg.cpp:318
 #, kde-format
 msgid "Show description labels for sliders"
-msgstr ""
+msgstr "Slayderlar uçun tavsif yorliqlarini körsatiş"
 
 #: gui/kmixprefdlg.cpp:321
 #, kde-format
 msgid "Show On Screen Display (&OSD)"
-msgstr ""
+msgstr "Ekrandagi indikatorda (&OSD) körsatiş"
 
 #: gui/kmixprefdlg.cpp:324
 #, kde-format
 msgid "Show an on-screen indicator when changing the volume via hotkeys"
 msgstr ""
+"Tezkor tugmalar orqali tovuş balandligi özgarganda ekrandagi indikatorni "
+"körsatiş"
 
 #: gui/kmixprefdlg.cpp:333
 #, kde-format
 msgid "Slider orientation (main window): "
-msgstr ""
+msgstr "Slayder yönalişi (asosiy oyna): "
 
 #: gui/kmixprefdlg.cpp:334
 #, kde-format
 msgid "Slider orientation (system tray popup):"
-msgstr ""
+msgstr "Slayder yönalişi (tizim patnisi qalqib çiquvçi oynasi):"
 
 #: gui/kmixprefdlg.cpp:335
 #, kde-format
 msgid "Set the orientation of the main window control sliders"
-msgstr ""
+msgstr "Asosiy oyna boşqaruv slayderlarining yönalişini belgilang"
 
 #: gui/kmixprefdlg.cpp:336
 #, kde-format
 msgid "Set the orientation of the system tray volume control sliders"
-msgstr ""
+msgstr "Tizim patnisi tovuş boşqaruvi slayderlarining yönalişini belgilang"
 
 #: gui/kmixprefdlg.cpp:348
 #, kde-format
 msgid "Dock in system tray"
-msgstr ""
+msgstr "Tizim patnisiga joylaş"
 
 #: gui/kmixprefdlg.cpp:351
 #, kde-format
@@ -1107,74 +1152,75 @@ msgid ""
 "Dock the mixer into the system tray. Click on it to open the popup volume "
 "control."
 msgstr ""
+"Mikşerni tizim patnisiga joylaş. Qalqib çiquvçi tovuş boşqaruvini oçiş uçun "
+"unga bosing."
 
 #: gui/kmixprefdlg.cpp:355
 #, kde-format
 msgid "Mixers to show in the popup volume control:"
-msgstr ""
+msgstr "Qalqib çiquvçi tovuş boşqaruvida körsatiladigan mikşerlar:"
 
 #: gui/kmixprefdlg.cpp:365
-#, fuzzy, kde-format
-#| msgid "Mixers"
+#, kde-format
 msgid "Select Mixers"
-msgstr "Mikserlar"
+msgstr "Mikşerlarni tanlaş"
 
 #: gui/kmixprefdlg.cpp:367
 #, kde-format
 msgid ""
 "The mixers that are checked here will be shown in the popup volume control."
 msgstr ""
+"Bu yerda belgilangan mikşerlar qalqib çiquvçi tovuş boşqaruvida körsatiladi."
 
 #: gui/kmixtoolbox.cpp:96
 #, kde-format
 msgid "No sound devices are installed or are currently available."
-msgstr ""
+msgstr "Heç qanday tovuş qurilmasi örnatilmagan yoki hozirda mavjud emas."
 
 #: gui/mdwslider.cpp:95
-#, fuzzy, kde-format
-#| msgid "&Channels"
+#, kde-format
 msgid "Split Channels"
-msgstr "&Kanallar"
+msgstr "Kanallarni ajratiş"
 
 #: gui/mdwslider.cpp:107 gui/mdwslider.cpp:626
 #, kde-format
 msgid "Capture"
-msgstr ""
+msgstr "Yozib oliş"
 
 #: gui/mdwslider.cpp:112
 #, kde-format
 msgid "Use Device"
-msgstr ""
+msgstr "Qurilmadan foydalaniş"
 
 #: gui/mdwslider.cpp:157
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Mute %2 on %1"
-msgstr ""
+msgstr "%1 dagi %2 ovozini öçiriş"
 
 #: gui/mdwslider.cpp:169
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Increase volume of %2 on %1"
-msgstr ""
+msgstr "%1 dagi %2 tovuşini kötariş"
 
 #: gui/mdwslider.cpp:177
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Decrease volume of %2 on %1"
-msgstr ""
+msgstr "%1 dagi %2 tovuşini pasaytiriş"
 
 #: gui/mdwslider.cpp:327
 #, kde-format
 msgctxt "%1=channel"
 msgid "Capture/Uncapture %1"
-msgstr ""
+msgstr "%1 ni yozib oliş/töxtatiş"
 
 #: gui/mdwslider.cpp:328
 #, kde-format
 msgctxt "%1=channel"
 msgid "Mute/Unmute %1"
-msgstr ""
+msgstr "%1 ovozini öçiriş/yoqiş"
 
 #: gui/mdwslider.cpp:332 gui/mdwslider.cpp:333 gui/mdwslider.cpp:334
 #, kde-format
@@ -1183,131 +1229,55 @@ msgid ""
 "%1\n"
 "%2"
 msgstr ""
+"%1\n"
+"%2"
 
 #: gui/mdwslider.cpp:678
 #, kde-format
 msgid "%1 (capture)"
-msgstr ""
+msgstr "%1 (yozib oliş)"
 
 #: gui/mdwslider.cpp:1101
 #, kde-format
 msgid "Automatic (according to category)"
-msgstr ""
+msgstr "Avtomatik (toifaga köra)"
 
 #: gui/mixdevicewidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "C&onfigure Shortcuts..."
+#, kde-format
 msgid "Channel Shortcuts..."
-msgstr "Tugmalar biri&kmasini moslash"
+msgstr "Kanal tezkor tugmalari..."
 
 #: gui/viewbase.cpp:88
-#, fuzzy, kde-format
-#| msgid "&Channels"
+#, kde-format
 msgid "Configure this view"
-msgstr "&Kanallar"
+msgstr "Uşbu körinişni sozlaş"
 
 #: gui/viewdockareapopup.cpp:483
-#, fuzzy, kde-format
-#| msgid "Show Mixer Window"
+#, kde-format
 msgid "Show the full mixer window"
-msgstr "Mikserning oynasini koʻrsatish"
+msgstr "Töliq mikşer oynasini körsatiş"
 
 #: gui/viewdockareapopup.cpp:515
 #, kde-format
 msgid "Load volume profile %1"
-msgstr ""
+msgstr "%1-tovuş profilini yuklaş"
 
 #: gui/viewsliders.cpp:181
 #, kde-format
 msgid "Nothing is playing audio."
-msgstr ""
+msgstr "Heç narsa audio ijro etmayapti."
 
 #: gui/viewsliders.cpp:184
 #, kde-format
 msgid "Nothing is capturing audio."
-msgstr ""
+msgstr "Heç narsa audio yozib olmayapti."
 
 #: gui/viewsliders.cpp:185
 #, kde-format
 msgid "There are no capture devices."
-msgstr ""
+msgstr "Yozib oliş qurilmalari yöq."
 
 #: gui/viewsliders.cpp:186
 #, kde-format
 msgid "There are no playback devices."
-msgstr ""
-
-#, fuzzy
-#~| msgid "&Channels"
-#~ msgid "Configure Channels..."
-#~ msgstr "&Kanallar"
-
-#~ msgid "Device Settings"
-#~ msgstr "Uskunaning moslamalari"
-
-#~ msgid "&Hide"
-#~ msgstr "&Bekitish"
-
-#~ msgid "C&onfigure Shortcuts..."
-#~ msgstr "Tugmalar biri&kmasini moslash"
-
-#~ msgid "&Muted"
-#~ msgstr "Tovushsi&z"
-
-#, fuzzy
-#~| msgid "M&ute"
-#~ msgid "Mo&ve"
-#~ msgstr "Tovushsi&z"
-
-#~ msgid "&Channels"
-#~ msgstr "&Kanallar"
-
-#~ msgid " (Muted)"
-#~ msgstr " (Tovushsiz)"
-
-#~ msgid "&Use custom colors"
-#~ msgstr "&Boshqa ranglarni ishlatish"
-
-#~ msgid "Active"
-#~ msgstr "Aktiv"
-
-#~ msgid "Muted"
-#~ msgstr "Tovushsiz"
-
-#, fuzzy
-#~ msgid "&File"
-#~ msgstr "&Bekitish"
-
-#, fuzzy
-#~ msgid "&Help"
-#~ msgstr "&Bekitish"
-
-#, fuzzy
-#~| msgid "Mixer"
-#~ msgid "KDE Mixer"
-#~ msgstr "Mikser"
-
-#~ msgid "Configure &Global Shortcuts..."
-#~ msgstr "Umumiy tugmalar &birikmasini moslash"
-
-#~ msgid "Output"
-#~ msgstr "Chiqish"
-
-#~ msgid "Input"
-#~ msgstr "Kirish"
-
-#, fuzzy
-#~ msgid "Volume Values: "
-#~ msgstr "Tovush %1%"
-
-#~ msgid "&None"
-#~ msgstr "&Yoʻq"
-
-#~ msgid "A&bsolute"
-#~ msgstr "A&bsolyut"
-
-#~ msgid "&Relative"
-#~ msgstr "&Nisbiy"
-
-#~ msgid "C&onfigure Global Shortcuts..."
-#~ msgstr "Umumiy tugmalar &birikmasini moslash"
+msgstr "Ijro etiş qurilmalari yöq."
