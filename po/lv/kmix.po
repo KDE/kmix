@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmix\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-09-27 13:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -76,7 +77,7 @@ msgstr "„KMix“ — KDE pilnvērtīgais mazais mikseris"
 #: apps/kmixmain.cpp:61
 #, kde-format
 msgid "(c) 1996-2024 The KMix Authors"
-msgstr "(c) 1996—2024 „KMix“ autori"
+msgstr "(c) 1996–2024 „KMix“ autori"
 
 #: apps/kmixmain.cpp:64
 #, kde-format
@@ -131,7 +132,7 @@ msgstr "Jonathan Marten"
 #, kde-format
 msgid "KF5 hotplugging, ALSA/OSS volume feedback, GUI improvements, KF6 port"
 msgstr ""
-"KF5 ātrā pieslēgšana, ALSA/OSS skaļuma priekšskatījums, saskarnes "
+"KF5 karstā pievienošana, ALSA/OSS skaļuma atgriezeniskā skaņa, saskarnes "
 "uzlabojumi, KF6 ports"
 
 #: apps/kmixmain.cpp:75
@@ -182,7 +183,7 @@ msgstr "Erwin Mascher"
 #: apps/kmixmain.cpp:80
 #, kde-format
 msgid "Improving support for emu10k1 based soundcards"
-msgstr "Uzlabots „emu10k1“ bāzēto skaņas karšu atbalsts"
+msgstr "„emu10k1“ skaņas karšu atbalsta uzlabošana"
 
 #: apps/kmixmain.cpp:81
 #, kde-format
@@ -212,7 +213,7 @@ msgstr "ALSA"
 #: apps/kmixmain.cpp:96
 #, kde-format
 msgid "Advanced Linux Sound Architecture"
-msgstr "Modernā „Linux“ skaņas sistēma"
+msgstr "Uzlabotā „Linux“ skaņas arhitektūra"
 
 #: apps/kmixmain.cpp:101
 #, kde-format
@@ -257,7 +258,7 @@ msgstr "Ieslēgt (eksperimentālo) vairāku draiveru režīmu."
 #: apps/kmixmain.cpp:126
 #, kde-format
 msgid "Do not show the system tray volume control."
-msgstr "Nerādīt sistēmas ikonu joslas skaļuma vadīklas."
+msgstr "Nerādīt skaļuma vadīklu sistēmas ikonu joslā."
 
 #: apps/kmixwindow.cpp:166
 #, kde-format
@@ -357,7 +358,7 @@ msgstr "Nevar pievienot skatu — skats jau pastāv."
 #: apps/kmixwindow.cpp:856
 #, kde-format
 msgid "The sound device '%1' was connected."
-msgstr "Ir savienota skaņas ierīce „%1“."
+msgstr "Ir pievienota skaņas ierīce „%1“."
 
 #: apps/kmixwindow.cpp:909
 #, kde-format
@@ -370,8 +371,8 @@ msgid ""
 "The current master device was disconnected. Changing master to '%1' on "
 "device '%2'."
 msgstr ""
-"Pašreizējā galvenā ierīce ar atvienota. Galvenās ierīces statuss tiek nodots "
-"„%1“, kas atrodas ierīcē „%2“."
+"Pašreizējā galvenā ierīce ir atvienota. Galvenā ierīce tiek mainīta uz „%1“ "
+"ierīcē „%2“."
 
 #: apps/kmixwindow.cpp:941
 #, kde-format
@@ -385,7 +386,7 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
-"Palīdzības programma vai nu nav uzinstalēta, vai arī nedarbojas.\n"
+"Palīdzības programma vai nu nav instalēta, vai arī nedarbojas.\n"
 "\n"
 "%1"
 
@@ -397,7 +398,7 @@ msgstr "Mikseris (%1)"
 #: apps/volumefeedback.cpp:280
 #, kde-format
 msgid "Volume Control Feedback Sound"
-msgstr "Skaļuma vadīklas priekšskatījuma skaņa"
+msgstr "Skaļuma vadīklas atgriezeniskās saites skaņa"
 
 #: backends/mixer_alsa9.cpp:964
 #, kde-format
@@ -405,7 +406,7 @@ msgid ""
 "You do not have permission to access the alsa mixer device.\n"
 "Please verify if all alsa devices are properly created."
 msgstr ""
-"Jums nav atļaujas piekļuvei pie ALSA miksera ierīces.\n"
+"Jums nav atļaujas piekļūt ALSA miksera ierīcei.\n"
 "Pārbaudiet, vai visas ALSA ierīces ir pareizi izveidotas."
 
 #: backends/mixer_alsa9.cpp:968
@@ -416,7 +417,7 @@ msgid ""
 "soundcard driver is loaded.\n"
 msgstr ""
 "ALSA mikseris nav atrasts.\n"
-"Pārbaudiet, vai skaņas karte ir instalēta un vai \n"
+"Pārbaudiet, vai skaņas karte ir instalēta un vai\n"
 "skaņas kartes draiveris ir ielādēts.\n"
 
 #: backends/mixer_mpris2.cpp:53
@@ -549,8 +550,8 @@ msgid ""
 "kmix: You do not have permission to access the mixer device.\n"
 "Login as root and do a 'chmod a+rw /dev/mixer*' to allow the access."
 msgstr ""
-"„kmix“: jums nav tiesību piekļūt miksera iekārtai.\n"
-"Pieslēdzieties kā saknes lietotājs un atļaujiet visiem piekļūt iekārtai\n"
+"„kmix“: jums nav tiesību piekļūt miksera ierīcei.\n"
+"Pieslēdzieties kā saknes lietotājs un atļaujiet visiem piekļūt ierīcei\n"
 "ar „chmod a+rw /dev/mixer*“ palīdzību."
 
 #: backends/mixer_oss.cpp:244
@@ -580,7 +581,7 @@ msgstr ""
 "„kmix“: neizdevās atrast mikseri.\n"
 "Pārbaudiet, vai jums ir skaņas karte un\n"
 "ka tās draiveris ir ielādēts.\n"
-"„Linux“ draivera ielādēšanai lieto „insmod“ komandu.\n"
+"„Linux“ sistēmā draivera ielādēšanai lieto „insmod“ komandu.\n"
 "Lietojot OSS4 no „4front“, lietojiet „soundon“ komandu."
 
 #: backends/mixer_pulse.cpp:352 backends/mixer_pulse.cpp:409
@@ -616,7 +617,7 @@ msgstr "Tveršanas plūsmas"
 #: backends/mixer_sndio.cpp:164
 #, kde-format
 msgid "Server Devices"
-msgstr "Tveršanas ierīces"
+msgstr "Servera ierīces"
 
 #: backends/mixer_sun.cpp:69
 #, kde-format
@@ -654,7 +655,7 @@ msgid ""
 "kmix: You do not have permission to access the mixer device.\n"
 "Ask your system administrator to fix /dev/audioctl to allow access."
 msgstr ""
-"„kmix“: jums nav tiesību piekļūt miksera iekārtai.\n"
+"„kmix“: jums nav tiesību piekļūt miksera ierīcei.\n"
 "Palūdziet sistēmas administratoram izmainīt „/dev/audioctl“ piekļuves "
 "tiesības."
 
@@ -664,8 +665,8 @@ msgid ""
 "kmix:You do not have permission to access the mixer device.\n"
 "Please check your operating systems manual to allow the access."
 msgstr ""
-"„kmix“: jums nav tiesību izmantot miksera iekārtu.\n"
-"Pārbaudiet piekļuves tiesības miksera iekārtai."
+"„kmix“: jums nav tiesību piekļūt miksera ierīcei.\n"
+"Lai atļautu piekļuvi, skatiet operētājsistēmas rokasgrāmatu."
 
 #: backends/mixerbackend.cpp:328
 #, kde-format
@@ -752,7 +753,7 @@ msgstr "Labais"
 #, kde-format
 msgctxt "Channel name"
 msgid "Center"
-msgstr "Vidējais"
+msgstr "Centrālais"
 
 #: core/volume.cpp:61
 #, kde-format
@@ -834,7 +835,7 @@ msgstr "Izvēlieties dizainu jaunajam skatam:"
 #: gui/dialogselectmaster.cpp:44 gui/dialogselectmaster.cpp:140
 #, kde-format
 msgid "Select Master Channel"
-msgstr "Izvēlieties galveno kanālu"
+msgstr "Izvēlēties galveno kanālu"
 
 #: gui/dialogselectmaster.cpp:74
 #, kde-format
@@ -857,11 +858,11 @@ msgid ""
 "global shortcut keys, and the <interface>Mute</interface> action in the "
 "system tray popup menu.</para>"
 msgstr ""
-"<para>Te varat norādīt galveno skaņas ierīci (jābūt vairāk par vienu ierīci) "
-"un tās galveno kanālu.</para><para>Galvenais kanāls ir tas kanāls, ko "
-"ietekmē sistēmas ikonu joslas skaļuma vadīkla, skaļuma regulēšanas saīsnes "
-"un <interface>apklusināšanas</interface> darbība sistēmas ikonu joslas "
-"izlecošajā izvēlnē.</para>"
+"<para>Te varat norādīt galveno skaņas ierīci (ja tādas ir vairākas) un tās "
+"galveno kanālu.</para><para>Galvenais kanāls ir tas kanāls, ko ietekmē "
+"sistēmas ikonu joslas skaļuma vadīkla, skaļuma palielināšanas, samazināšanas "
+"un apklusināšanas globālās saīsnes un <interface>apklusināšanas</interface> "
+"darbība sistēmas ikonu joslas uznirstošajā izvēlnē.</para>"
 
 #: gui/dialogselectmaster.cpp:203
 #, kde-format
@@ -963,7 +964,7 @@ msgstr "Konfigurēt"
 #: gui/kmixprefdlg.cpp:85
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: gui/kmixprefdlg.cpp:86
 #, kde-format
@@ -978,7 +979,7 @@ msgstr "Palaist „KMix“ līdz ar darbvirsmu"
 #: gui/kmixprefdlg.cpp:128
 #, kde-format
 msgid "Start KMix automatically when the desktop starts"
-msgstr "Automātiski palaist „KMix“, ierakstoties darbvirsmā"
+msgstr "Automātiski palaist „KMix“, kad tiek palaista darbvirsma"
 
 #: gui/kmixprefdlg.cpp:131
 #, kde-format
@@ -987,7 +988,7 @@ msgid ""
 "is missing. Check that KMix is installed correctly."
 msgstr ""
 "Automātiska palaišana nedarbosies, jo trūkst automātiskas palaišanas datnes "
-"„kmix_autostart.desktop“. Pārbaudiet, vai „KMix“ ir pareizi ieinstalēta."
+"„kmix_autostart.desktop“. Pārbaudiet, vai „KMix“ ir pareizi instalēts."
 
 #: gui/kmixprefdlg.cpp:141
 #, kde-format
@@ -1000,8 +1001,8 @@ msgid ""
 "Restore all mixer volume levels and switches to their last used settings "
 "when the desktop starts"
 msgstr ""
-"Palaižot darbvirsmu, atjaunot miksera skaļuma līmeņus un slēdžus uz to "
-"pēdējiem iestatījumiem."
+"Palaižot darbvirsmu, atjaunot visus miksera skaļuma līmeņus un slēdžus uz to "
+"pēdējiem iestatījumiem"
 
 #: gui/kmixprefdlg.cpp:148
 #, kde-format
@@ -1022,7 +1023,7 @@ msgstr "&Vertikāls"
 #: gui/kmixprefdlg.cpp:214
 #, kde-format
 msgid "Behavior"
-msgstr "Izturēšanās"
+msgstr "Uzvedība"
 
 #: gui/kmixprefdlg.cpp:228
 #, kde-format
@@ -1040,7 +1041,7 @@ msgstr "Ļauj skaļumu palielināt virs ieteiktā maksimuma (parasti līdz 150 %
 #: gui/kmixprefdlg.cpp:236
 #, kde-format
 msgid "Volume overdrive is only available for PulseAudio."
-msgstr "Skaļuma pārsniegšana ir pieejama tikai „PulseAudio“ sistēmā"
+msgstr "Skaļuma pārsniegšana ir pieejama tikai „PulseAudio“ sistēmā."
 
 #: gui/kmixprefdlg.cpp:246
 #, kde-format
@@ -1050,18 +1051,19 @@ msgstr "Lai skaļuma pārsniegšana stātos spēkā, „%1“ ir jāpārstartē.
 #: gui/kmixprefdlg.cpp:256
 #, kde-format
 msgid "Volume feedback"
-msgstr "Skaļuma priekšskatījums"
+msgstr "Skaļuma atgriezeniskā skaņa"
 
 #: gui/kmixprefdlg.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Play a sample sound when the volume changes"
-msgstr "Atskaņo norādītu skaņu, izmainot skaļumu"
+msgstr "Atskaņo skaņas paraugu, kad mainās skaļums"
 
 #: gui/kmixprefdlg.cpp:264
 #, kde-format
 msgid "Volume feedback is only available when configured with Canberra."
-msgstr "Skaļuma priekšskatījums ir pieejams tikai konfigurācijā ar „Canberra“."
+msgstr ""
+"Skaļuma atgriezeniskā skaņa ir pieejama tikai konfigurācijā ar „Canberra“."
 
 #: gui/kmixprefdlg.cpp:286
 #, kde-kuit-format
@@ -1073,7 +1075,7 @@ msgid ""
 "para><para>%1 must be restarted for this change to take effect.</para>"
 msgstr ""
 "<para>Nosaka skaļuma izmaiņas soli kā procentuālo izteiksmi no skaļuma "
-"diapazona.</para><para>Šis ietekmē skaļuma izmainīšanu ar saīšņu taustiņiem, "
+"diapazona.</para><para>Tas ietekmē skaļuma izmainīšanu ar saīšņu taustiņiem, "
 "ar peles rullīti sistēmas ikonu joslā vai ar slīdņa pārvietošanu pa soļiem.</"
 "para><para>Lai tas stātos spēkā, „%1“ ir jāpārstartē.</para>"
 
@@ -1116,7 +1118,7 @@ msgstr "Rādīt virslogu paziņojumu (&OSD)"
 #, kde-format
 msgid "Show an on-screen indicator when changing the volume via hotkeys"
 msgstr ""
-"Rādīt virs logiem izlecošu indikatoru, kad maināt skaļumu ar saīšņu "
+"Rādīt virs logiem uznirstošu indikatoru, kad maināt skaļumu ar saīšņu "
 "taustiņiem"
 
 #: gui/kmixprefdlg.cpp:333
@@ -1127,7 +1129,7 @@ msgstr "Slīdņa orientācija (pamata logā): "
 #: gui/kmixprefdlg.cpp:334
 #, kde-format
 msgid "Slider orientation (system tray popup):"
-msgstr "Slīdņu orientācija (sistēmas ikonu joslas izlecošajā lodziņā):"
+msgstr "Slīdņu orientācija (sistēmas ikonu joslas uznirstošajā logā):"
 
 #: gui/kmixprefdlg.cpp:335
 #, kde-format
@@ -1150,24 +1152,24 @@ msgid ""
 "Dock the mixer into the system tray. Click on it to open the popup volume "
 "control."
 msgstr ""
-"Mikseri dokot sistēmas ikonu joslā. Klikšķinot uz tā, atvērsies izlecošais "
-"logs ar skaļuma vadīklām."
+"Novietot mikseri sistēmas ikonu joslā. Noklikšķinot uz tā, atvērsies "
+"uznirstošā skaļuma vadīkla."
 
 #: gui/kmixprefdlg.cpp:355
 #, kde-format
 msgid "Mixers to show in the popup volume control:"
-msgstr "Izlecošajā skaļuma lodziņā parādāmie mikseri:"
+msgstr "Uznirstošajā skaļuma vadīklā rādāmie mikseri:"
 
 #: gui/kmixprefdlg.cpp:365
 #, kde-format
 msgid "Select Mixers"
-msgstr "Atlasiet mikserus"
+msgstr "Atlasīt mikserus"
 
 #: gui/kmixprefdlg.cpp:367
 #, kde-format
 msgid ""
 "The mixers that are checked here will be shown in the popup volume control."
-msgstr "Atzīmētie mikseri būs redzami skaļuma vadīklu izlecošajā logā."
+msgstr "Šeit atzīmētie mikseri būs redzami uznirstošajā skaļuma vadīklā."
 
 #: gui/kmixtoolbox.cpp:96
 #, kde-format
@@ -1193,19 +1195,19 @@ msgstr "Izmantot ierīci"
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Mute %2 on %1"
-msgstr "Apklusināt „%2“, kas nāk no „%1“"
+msgstr "Apklusināt „%2“ ierīcē „%1“"
 
 #: gui/mdwslider.cpp:169
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Increase volume of %2 on %1"
-msgstr "Palielināt „%2“ skaļumu, kas nāk no „%1“"
+msgstr "Palielināt „%2“ skaļumu ierīcē „%1“"
 
 #: gui/mdwslider.cpp:177
 #, kde-format
 msgctxt "1=device name, 2=control name"
 msgid "Decrease volume of %2 on %1"
-msgstr "Samazināt „%2“ skaļumu, kas nāk no „%1“"
+msgstr "Samazināt „%2“ skaļumu ierīcē „%1“"
 
 #: gui/mdwslider.cpp:327
 #, kde-format
@@ -1232,7 +1234,7 @@ msgstr ""
 #: gui/mdwslider.cpp:678
 #, kde-format
 msgid "%1 (capture)"
-msgstr "%1 (tvert)"
+msgstr "%1 (tveršana)"
 
 #: gui/mdwslider.cpp:1101
 #, kde-format
@@ -1257,7 +1259,7 @@ msgstr "Rādīt pilnu miksera logu"
 #: gui/viewdockareapopup.cpp:515
 #, kde-format
 msgid "Load volume profile %1"
-msgstr "Ielādēt skaļuma profilu „%1“"
+msgstr "Ielādēt skaļuma profilu %1"
 
 #: gui/viewsliders.cpp:181
 #, kde-format
