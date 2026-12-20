@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: kmix\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-11 23:00+0200\n"
+"PO-Revision-Date: 2026-12-19 09:00+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -751,7 +751,7 @@ msgid ""
 "manually activated to enable the headphone output."
 msgstr ""
 "Управление громкостью наушников. Некоторые звуковые карты имеют ручной "
-"переключатель навыход для наушников."
+"переключатель на выход для наушников."
 
 #: backends/mixerbackend.cpp:355
 #, kde-format
