@@ -56,6 +56,7 @@ Name[sv]=Återställ mixerinställningar
 Name[tr]=Karıştırıcı Ayarlarını Geri Yükle
 Name[ug]=ئارىلاشتۇرغۇچ تەڭشىكىنى ئەسلىگە كەلتۈر
 Name[uk]=Відновити параметри мікшера
+Name[uz]=Mikşer sozlamalarini tiklaş
 Name[zh_CN]=还原混音器设置
 Name[zh_TW]=回復混音器設定
 Exec=kmixctrl --restore
