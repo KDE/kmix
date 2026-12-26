@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: kmix\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -386,7 +386,7 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
-"Palīdzības programma vai nu nav instalēta, vai arī nedarbojas.\n"
+"Palīglietotne vai nu nav instalēta, vai arī nedarbojas.\n"
 "\n"
 "%1"
 
@@ -423,7 +423,7 @@ msgstr ""
 #: backends/mixer_mpris2.cpp:53
 #, kde-format
 msgid "Application Streams"
-msgstr "Programmu straumes"
+msgstr "Lietotņu straumes"
 
 #: backends/mixer_oss.cpp:73
 msgid "Volume"
@@ -521,7 +521,7 @@ msgstr "Video"
 
 #: backends/mixer_oss.cpp:80
 msgid "Radio"
-msgstr "Rādio"
+msgstr "Radio"
 
 #: backends/mixer_oss.cpp:81
 msgid "Monitor"
@@ -587,7 +587,7 @@ msgstr ""
 #: backends/mixer_pulse.cpp:352 backends/mixer_pulse.cpp:409
 #, kde-format
 msgid "Unknown Application"
-msgstr "Nezināma programma"
+msgstr "Nezināma lietotne"
 
 #: backends/mixer_pulse.cpp:455
 #, kde-format
@@ -1282,7 +1282,6 @@ msgid "There are no playback devices."
 msgstr "Nav pieejamas ierīces atskaņošanai."
 
 #, fuzzy
-#~| msgid "Configure &Channels..."
 #~ msgid "Configure Channels..."
 #~ msgstr "Konfigurēt &kanālus..."
 
@@ -1314,7 +1313,6 @@ msgstr "Nav pieejamas ierīces atskaņošanai."
 #~ msgstr "&Apklusināts"
 
 #, fuzzy
-#~| msgid "Capture"
 #~ msgid "Captu&re"
 #~ msgstr "Tvert"
 
@@ -1376,7 +1374,6 @@ msgstr "Nav pieejamas ierīces atskaņošanai."
 #~ msgstr "Skats jau eksistē. Nevar pievienot skatu."
 
 #, fuzzy
-#~| msgid "Mixer"
 #~ msgid "KDE Mixer"
 #~ msgstr "Mikseris"
 
